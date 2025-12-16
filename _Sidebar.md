@@ -4,3 +4,6 @@
 - [디자인 - Figma](https://www.figma.com/design/H6Yv0kWRiu8KLd5bQ8eHao/And02-Figma?node-id=0-1&t=jjZYtNymPR3hEYDs-1)
 ## 팀 규칙
 - [그라운드 룰](https://github.com/boostcampwm2025/and02-boostcamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-%EB%B0%8F-%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95%ED%91%9C)
+
+## 학습
+- [인코딩과 코덱](https://wave-plaster-818.notion.site/2cbdc15c337c80578443e911f864bb61)
