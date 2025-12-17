@@ -7,3 +7,4 @@
 
 ## 학습
 - [인코딩과 코덱](https://wave-plaster-818.notion.site/2cbdc15c337c80578443e911f864bb61)
+- [동영상 업로드(NCP)](https://famous-breadfruit-a8e.notion.site/2ca05c55380a80428a0ddebf7d0fc2a6?source=copy_link)
