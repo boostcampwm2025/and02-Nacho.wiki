@@ -8,3 +8,4 @@
 ## 학습
 - [인코딩과 코덱](https://wave-plaster-818.notion.site/2cbdc15c337c80578443e911f864bb61)
 - [동영상 업로드(NCP)](https://famous-breadfruit-a8e.notion.site/2ca05c55380a80428a0ddebf7d0fc2a6?source=copy_link)
+- [실시간 스트리밍(NCP Live Station)](https://shorthaired-mailman-881.notion.site/NCP-Live-Station-2cac50288afe80ce8758ee560040a391#2cdc50288afe803f9be5c6b7d551ecf5)
