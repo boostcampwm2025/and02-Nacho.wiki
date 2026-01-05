@@ -17,3 +17,4 @@
 - [실시간 스트리밍(NCP Live Station)](https://shorthaired-mailman-881.notion.site/NCP-Live-Station-2cac50288afe80ce8758ee560040a391#2cdc50288afe803f9be5c6b7d551ecf5)
 - [실시간 스트리밍(AWS-IVS)](https://wave-plaster-818.notion.site/AWS-IVS-2cddc15c337c80578dbff82610955297?pvs=74)
 - [스트리밍 서비스 가격비교](https://adventurous-pyramid-33a.notion.site/2cd507e6a5128038b97cf5ee8a6ffe80?pvs=73)
+- [주소검색 API 비교](https://adventurous-pyramid-33a.notion.site/API-2de507e6a5128049bda7d20bb9b178ab?source=copy_link)
