@@ -20,4 +20,5 @@
 - [주소검색 API 비교](https://adventurous-pyramid-33a.notion.site/API-2de507e6a5128049bda7d20bb9b178ab?source=copy_link)
 
 ## 구현
-- [datepicker 컴포넌트](https://shorthaired-mailman-881.notion.site/2d7c50288afe80108b77dd281f81329f?source=copy_link)
+- [DatePicker 컴포넌트](https://shorthaired-mailman-881.notion.site/2d7c50288afe80108b77dd281f81329f?source=copy_link)
+- [TimePicker 컴포넌트](https://fabulous-gum-e0f.notion.site/2d94cc359eb68013b1f0f82915c7c159?source=copy_link)
