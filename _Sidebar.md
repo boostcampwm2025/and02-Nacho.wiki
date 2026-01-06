@@ -22,3 +22,4 @@
 ## 구현
 - [DatePicker 컴포넌트](https://shorthaired-mailman-881.notion.site/2d7c50288afe80108b77dd281f81329f?source=copy_link)
 - [TimePicker 컴포넌트](https://fabulous-gum-e0f.notion.site/2d94cc359eb68013b1f0f82915c7c159?source=copy_link)
+- [미디어 업로더 구현](https://fabulous-gum-e0f.notion.site/2e04cc359eb680c7b4efcc28bc6c7429?source=copy_link)
