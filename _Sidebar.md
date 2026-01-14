@@ -9,6 +9,7 @@
 
 ## 학습
 - [인코딩과 코덱](https://wave-plaster-818.notion.site/2cbdc15c337c80578443e911f864bb61)
+- [Bitmap - 이미지 로드](https://www.notion.so/Bitmap-2e7dc15c337c80ce970bf7b6df80f298?source=copy_link)
 
 
 ## 기술 비교 
