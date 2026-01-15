@@ -10,7 +10,7 @@
 ## 학습
 - [인코딩과 코덱](https://wave-plaster-818.notion.site/2cbdc15c337c80578443e911f864bb61)
 - [Bitmap - 이미지 로드](https://www.notion.so/Bitmap-2e7dc15c337c80ce970bf7b6df80f298?source=copy_link)
-
+- [AnnotatedString vs Spannable](https://www.notion.so/Rich-Text-Editor-2e7507e6a51280518704ebf64a36956e?source=copy_link)
 
 ## 기술 비교 
 - [동영상 업로드(NCP)](https://famous-breadfruit-a8e.notion.site/2ca05c55380a80428a0ddebf7d0fc2a6?source=copy_link)
