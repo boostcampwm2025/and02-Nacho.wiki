@@ -1,6 +1,7 @@
 ## And02
 - [팀 소개](https://github.com/boostcampwm2025/and02-boostcamp/wiki#%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
 - [프로젝트 기획서](https://adventurous-pyramid-33a.notion.site/2-AndLife-2e8507e6a512800fbf86f00b9811e9ae?source=copy_link)
+- [발표 자료](https://github.com/boostcampwm2025/and02-boostcamp/wiki/%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C)
 
 ## 팀 규칙
 - [그라운드 룰](https://github.com/boostcampwm2025/and02-boostcamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-%EB%B0%8F-%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95%ED%91%9C)
