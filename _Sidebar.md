@@ -14,6 +14,9 @@
 - [AnnotatedString vs Spannable](https://www.notion.so/Rich-Text-Editor-2e7507e6a51280518704ebf64a36956e?source=copy_link)
 - [세션 VS 토큰 Android에서는?](https://www.notion.so/VS-Android-2f5dc15c337c80c68ef3e504b51a1e53?source=copy_link)
 
+## 트러블 슈팅
+- [딥링크 - Intent, AppsFlyer 이중 호출 문제](https://twisty-carbon-09a.notion.site/2f9e6806b6f48085a6fdf351978d4f85)
+
 ## 기술 비교 
 - [동영상 업로드(NCP)](https://famous-breadfruit-a8e.notion.site/2ca05c55380a80428a0ddebf7d0fc2a6?source=copy_link)
 - [영상 업로드 비교](https://adventurous-pyramid-33a.notion.site/2cd507e6a5128019afbbccea14e5f98a?pvs=73)
