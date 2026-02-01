@@ -16,7 +16,7 @@
 - [AnnotatedString vs Spannable](https://www.notion.so/Rich-Text-Editor-2e7507e6a51280518704ebf64a36956e?source=copy_link)
 ### 3. Login Process
 - [세션 VS 토큰 Android에서는?](https://www.notion.so/VS-Android-2f5dc15c337c80c68ef3e504b51a1e53?source=copy_link)
-### 4. 인프라 CI/CD
+### 4. CI/CD
 - [GitHub Actions와 Docker를 활용한 자동 배포](https://twisty-carbon-09a.notion.site/CI-CD-2d6e6806b6f4800b88f8fe69153885b8?pvs=73)
 
 ### 5. 트러블 슈팅
