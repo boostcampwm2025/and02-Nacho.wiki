@@ -8,7 +8,7 @@
 - [깃허브 컨벤션](https://github.com/boostcampwm2025/and02-boostcamp/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [코드 컨벤션](https://github.com/boostcampwm2025/and02-boostcamp/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-## AndLife 기술로그
+## 기술로그
 ### 1. Media
 - [인코딩과 코덱](https://wave-plaster-818.notion.site/2cbdc15c337c80578443e911f864bb61)
 - [Bitmap - 이미지 로드](https://www.notion.so/Bitmap-2e7dc15c337c80ce970bf7b6df80f298?source=copy_link)
