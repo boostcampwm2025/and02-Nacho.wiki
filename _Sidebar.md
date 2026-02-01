@@ -21,6 +21,7 @@
 
 ### 5. 트러블 슈팅
 - [딥링크 - Intent, AppsFlyer 이중 호출 문제](https://twisty-carbon-09a.notion.site/2f9e6806b6f48085a6fdf351978d4f85)
+- [방명록 미디어 N+1 문제 해결하기](https://twisty-carbon-09a.notion.site/API-2dde6806b6f480b6b65ec5f86e05c3f1?pvs=73)
 
 ### 6. 기술 비교 
 - [동영상 업로드(NCP)](https://famous-breadfruit-a8e.notion.site/2ca05c55380a80428a0ddebf7d0fc2a6?source=copy_link)
