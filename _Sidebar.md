@@ -38,3 +38,4 @@
 - [딥링크 및 공유 구현](https://famous-breadfruit-a8e.notion.site/2e105c55380a8063a3b1f6410e6a9106?source=copy_link)
 - [미디어 다운로드 구현](https://famous-breadfruit-a8e.notion.site/2fa05c55380a8028bd75dd7226cc4621?source=copy_link)
 - [영상 자동 재생 구현](https://fabulous-gum-e0f.notion.site/2fa4cc359eb6806aab3ceb40567086c5?source=copy_link)
+- [방명록 업로드 구현](https://shorthaired-mailman-881.notion.site/2fac50288afe8011bb54dcd7796f50ba?source=copy_link)
