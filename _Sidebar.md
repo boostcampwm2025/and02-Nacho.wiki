@@ -9,8 +9,8 @@
 - [코드 컨벤션](https://github.com/boostcampwm2025/and02-Nacho/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99-%E2%80%90-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 기술
-- [Media - 인코딩과 코덱](https://wave-plaster-818.notion.site/2cbdc15c337c80578443e911f864bb61)
-- [Media - Bitmap 이미지 로드](https://www.notion.so/Bitmap-2e7dc15c337c80ce970bf7b6df80f298?source=copy_link)
+- [Media - 인코딩과 코덱](https://github.com/boostcampwm2025/and02-Nacho/wiki/%EA%B8%B0%EC%88%A0-%E2%80%90-Media-%E2%80%90-%EC%9D%B8%EC%BD%94%EB%94%A9%EA%B3%BC-%EC%BD%94%EB%8D%B1)
+- [Media - Bitmap 이미지 로드](https://github.com/boostcampwm2025/and02-Nacho/wiki/%EA%B8%B0%EC%88%A0-%E2%80%90-Media-%E2%80%90-Bitmap-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%A1%9C%EB%93%9C)
 - [TextEditor - AnnotatedString vs Spannable](https://www.notion.so/Rich-Text-Editor-2e7507e6a51280518704ebf64a36956e?source=copy_link)
 - [Login - 세션 VS 토큰 Android에서는?](https://www.notion.so/VS-Android-2f5dc15c337c80c68ef3e504b51a1e53?source=copy_link)
 - [CI/CD - GitHub Actions와 Docker를 활용한 자동 배포](https://twisty-carbon-09a.notion.site/CI-CD-2d6e6806b6f4800b88f8fe69153885b8?pvs=73)
