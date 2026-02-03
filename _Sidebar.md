@@ -1,6 +1,6 @@
 ## AndLife
 - [팀 소개](https://github.com/boostcampwm2025/and02-boostcamp/wiki#%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
-- [프로젝트 기획서](https://github.com/boostcampwm2025/and02-Nacho/wiki/AndLife-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
+- [프로젝트 기획서](https://github.com/boostcampwm2025/and02-Nacho/wiki/AndLife-%E2%80%90-%EB%82%98%EC%97%90%EA%B2%8C%EB%A1%9C%EC%9D%98-%EC%B4%88%EB%8C%80-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [발표 자료](https://github.com/boostcampwm2025/and02-Nacho/wiki/AndLife-%E2%80%90-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C)
 
 ## 팀 규칙
