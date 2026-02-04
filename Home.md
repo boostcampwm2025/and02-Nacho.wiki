@@ -69,13 +69,31 @@ Andlife 팀은 단순히 기능을 만드는 것에 그치지 않고, **성능 �
 - 영상 첫 재생 시간 80% 이상 감소 (2.1초 → 0.4초)
 - 스크롤 버벅임 크게 감소, OOM 발생 케이스 감소
 
-### View System 기반 RichTextEditor 구현
-- 문제: 이미지 삽입, 텍스트 스타일링, 자유로운 드래그 선택이 가능한 에디터 요구사항 발생
-- 기술적 제약:
-  - Compose: AnnotatedString의 인라인 이미지 미지원 및 커서 제어의 복잡성
-  - 제조사 IME 이슈: 삼성/구글 키보드별 한글 조합 시 스타일 덮어쓰기 현상 발생
-- 해결: Interoperability(상호운용성) 활용
-  - Compose 내에서 AndroidView를 통해 기존 View System의 EditText + Spannable 활용
-  - BaseInputConnection 커스텀을 통해 제조사별 IME 동작 차이 극복 및 입력 제어 정밀화
-  - 향후 개선: 보다 정밀한 스타일링 제어를 위해 WebView 기반 에디터 도입 검토 중
+## **View System 기반 RichTextEditor 구현**
+
+### 요구사항
+
+- Bold, Italic, Font Size와 같은 Span Style과 문단(Paragraph) 스타일 변경이 가능하고 이미지 삽입이
+가능한 TextEditor
+- (1)텍스트 + (2)이미지 + (3)텍스트 구조에서  (1) ~ (3) 으로 서로의 경계를 넘어 드래그 선택이 가능하다.
+- 이미지는 글꼴 취급되어 백스페이스로 지울 수 있다.
+
+### 시도 및 문제
+
+- Compose의 AnnotatedString을 사용한 에디터 구현
+    - SpanStyle, Paragraph를 지원하지만 ImageSpan 같은 drawable 기반 Span이 없음
+- Compose의 BasicTextField + Image 블록 기반 구조
+    - 편집 중 커서 위치 / 선택 영역을 텍스트  - 이미지 - 텍스트 경계에서 자유롭게 선택 불가
+- TextField, BasicTextField에서 인라인 이미지 렌더링 기능 미지원
+- ImageSpan에 원본 크기 Bitmap 로드 시 메모리 사용량 증가
+
+### 해결방안
+
+- Compose 내에서 AndroidView를 활용하여 View System의 EditText + View Systme의 
+Spannable 조합 사용
+- ImageSpan을 통해 이미지를 글자처럼 취급 → 백스페이스 삭제, 드래그 선택 가능
+- View 크기 대비 원본 이미지 크기 비교 후 필요 시 다운샘플링 적용
+<img width="472" height="86" alt="image (2)" src="https://github.com/user-attachments/assets/4dc255a8-e43b-4ed7-a3bf-97ca41022d34" />
+<img width="481" height="85" alt="image (1)" src="https://github.com/user-attachments/assets/7d0e5726-f3e9-438e-8b44-e03a3850e028" />
+
 <br>
