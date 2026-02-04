@@ -1,16 +1,56 @@
-## 팀원 소개
+# 나에게로의 초대
+해당 위키는 Andlife 팀에서 마주한 기술적 도전과 해결 과정을 기록한 문서 저장소입니다.
+<br>
+<br>
 
-|                                                        김동경                                                        |                                                        서정우                                                        |                                                        윤미오                                                        |                                                        최동현                                                        |                                                        홍지민                                                         |
-|:-----------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------:|
-| <img src="https://avatars.githubusercontent.com/u/92030316?v=4" width=150 height=150 style="border-radius:100%" > |<img src="https://avatars.githubusercontent.com/u/89926090?v=4" width=150 height=150 style="border-radius:100%" > | <img src="https://avatars.githubusercontent.com/u/216482602?v=4" width=150 height=150 style="border-radius:100%" > | <img src="https://avatars.githubusercontent.com/u/95002650?v=4" width=150 height=150 style="border-radius:100%" > | <img src="https://avatars.githubusercontent.com/u/84127399?v=4" width=150 height=150 style="border-radius:100%" > |
-|                                      [@dongykung](https://github.com/dongykung)                                       |                                        [@seojw0124](https://github.com/seojw0124)                                    |                                    [@ant5555](https://github.com/ant5555)                                     |                                    [@CDHyun](https://github.com/CDHyun)                                     |                               [@jm3789](https://github.com/jm3789)                               |
+## Core Contributors
 
-## 팀 성장 목표
-### 학습 공유 세션
-각자 새로운 기술에 대해 학습한 것이 있다면 팀원들에게 지식을 전파하는 세미나를 가지기!
+Andlife 팀은 단순히 기능을 만드는 것에 그치지 않고, **성능 최적화**와 **코드의 재사용성**, 그리고 **안정적인 배포 환경**을 구축하는 데 집중했습니다.    
+각 팀원의 이름을 클릭하면 해당 담당자의 기여 상세 페이지로 이동합니다.
 
-### 주특기 만들기 / 기술적인 성장
-이번 프로젝트를 통해 각자 최소 한 가지 이상 자신 있는 주특기 만들기! <br/>
+| 프로필 | 팀원 및 역할 | 핵심 역량 및 기술적 기여 (Impact) | 관련 기술 문서 |
+| :---: | :--- | :--- | :--- |
+| <img src="https://avatars.githubusercontent.com/u/92030316?v=4" width=100> | **김동경**<br>[@dongykung](https://github.com/dongykung) | • **커스텀 에디터:** 확장성 있는 Text Editor 직접 설계 및 구현<br>• **이미지 최적화:** Bitmap 로드 프로세스 개선 및 메모리 효율화<br>• **보안 인증:** 보안 및 로그인 구축 | [인코딩과 코덱]<br>[Bitmap 이미지 로드]<br>[TextEditor]<br>[Login] |
+| <img src="https://avatars.githubusercontent.com/u/89926090?v=4" width=100> | **서정우**<br>[@seojw0124](https://github.com/seojw0124) | • **재생 최적화:** 비디오 자동 재생 성능 개선 및 대기 시간 단축<br>• **대용량 업로드:** Chunk 단위 미디어 업로드로 전송 안정성 확보<br>• **컴포넌트 설계:** 직관적인 시간 선택을 위한 커스텀 TimePicker 구현 | [미디어 업로드]<br>[TimePicker] |
+| <img src="https://avatars.githubusercontent.com/u/216482602?v=4" width=100> | **윤미오**<br>[@ant5555](https://github.com/ant5555) | • **사용자 유입:** 딥링크 시스템 구축을 통한 앱 전환율 최적화<br>• **데이터 영속성:** Room(로컬 DB)을 활용한 오프라인 데이터 처리<br>• **백그라운드:** 안정적인 미디어 다운로드 서비스 엔진 구축 | [딥링크]<br>[미디어 다운로드] |
+| <img src="https://avatars.githubusercontent.com/u/95002650?v=4" width=100> | **최동현**<br>[@CDHyun](https://github.com/CDHyun) | • **CI/CD:** CI/CD 파이프라인 자동화로 배포 사이클 단축<br>• **영상 재생 성능 개선:** 영상 재생 시 메모리 누수 분석 및 최적화<br>| [CI/CD]<br>[영상 재생 성능 개선] |
+| <img src="https://avatars.githubusercontent.com/u/84127399?v=4" width=100> | **홍지민**<br>[@jm3789](https://github.com/jm3789) | • **비동기 처리:** 백그라운드 기반 대용량 방명록/미디어 업로드 구현<br>• **컴포넌트 설계:** DatePicker 등 복합 제어 커스텀 위젯 개발 | [DatePicker]<br>[방명록 업로드] |
 
-### 많이 싸우기
-서로의 의견에 많이 부딪혀보고 해결해 나가는 과정 자체를 경험해보기!
+<br>
+
+
+## Category
+우측 사이드바의 카테고리를 통해 더 자세한 기술 의사결정 과정을 확인하실 수 있습니다.
+* **[팀 규칙]**: 우리 팀의 협업 방식
+* **[학습]**: 기술 도입 전 깊게 파고든 이론적 배경
+* **[구현]**: 복잡한 비즈니스 로직을 풀어낸 설계 구조
+* **[트러블 슈팅]**: 장애 발생부터 원인 분석, 해결까지의 기록
+* **[기술 비교]**: 적합한 스택을 찾기 위한 기술적 검토
+<br>
+
+## 기술적 도전
+### 미디어 업로드 안정성 및 효율 개선
+- 문제: 100MB 이상의 대용량 파일 로드 시 메모리 부족(OOM) 위험 및 네트워크 불안정 시 처음부터 재전송해야 하는 비효율 발생
+- 해결:
+  - Chunk 분할 전송: 파일을 10MB 단위의 청크로 분할하여 메모리 점유율 최소화
+  - 부분 재전송 전략: 전송 실패 시 실패한 청크만 재시도하도록 설계하여 네트워크 복구력 강화
+  - 병렬 전송: Coroutine async를 활용한 청크 병렬 전송으로 전체 업로드 시간 단축
+
+### ExoPlayer 객체 풀링(Pooling) 성능 최적화
+- 문제: 스크롤 시 영상 자동 재생 중 프레임 드랍(버벅임) 발생
+- 원인: 매번 ExoPlayer 인스턴스를 생성/해제하는 비용이 크고, 잦은 객체 생성으로 인한 GC(Garbage Collection) 부하 확인
+- 해결: Object Pooling 패턴 적용
+  - 고정된 수의 ExoPlayer 인스턴스를 미리 생성하여 관리
+  - 화면 진입 시 풀에서 객체 할당, 이탈 시 해제 대신 초기화 후 반환
+- 결과: GC 발생 빈도를 대폭 낮추어 스크롤 경험 및 렌더링 성능 개선
+
+### View System 기반 RichTextEditor 구현
+- 문제: 이미지 삽입, 텍스트 스타일링, 자유로운 드래그 선택이 가능한 에디터 요구사항 발생
+- 기술적 제약:
+  - Compose: AnnotatedString의 인라인 이미지 미지원 및 커서 제어의 복잡성
+  - 제조사 IME 이슈: 삼성/구글 키보드별 한글 조합 시 스타일 덮어쓰기 현상 발생
+- 해결: Interoperability(상호운용성) 활용
+  - Compose 내에서 AndroidView를 통해 기존 View System의 EditText + Spannable 활용
+  - BaseInputConnection 커스텀을 통해 제조사별 IME 동작 차이 극복 및 입력 제어 정밀화
+  - 향후 개선: 보다 정밀한 스타일링 제어를 위해 WebView 기반 에디터 도입 검토 중
+<br>
