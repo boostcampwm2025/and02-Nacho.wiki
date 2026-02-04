@@ -35,3 +35,6 @@
 - [실시간 스트리밍(AWS-IVS)](https://wave-plaster-818.notion.site/AWS-IVS-2cddc15c337c80578dbff82610955297?pvs=74)
 - [스트리밍 서비스 가격비교](https://adventurous-pyramid-33a.notion.site/2cd507e6a5128038b97cf5ee8a6ffe80?pvs=73)
 - [주소검색 API 비교](https://adventurous-pyramid-33a.notion.site/API-2de507e6a5128049bda7d20bb9b178ab?source=copy_link)
+
+## 리팩토링
+- [Exo Player 객체 풀링 / 프리 캐싱](https://twisty-carbon-09a.notion.site/Exo-Player-Object-Pooling-2fde6806b6f480f3a799f490c6541593)
