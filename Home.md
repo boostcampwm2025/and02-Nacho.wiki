@@ -71,16 +71,16 @@ Andlife 팀은 단순히 기능을 만드는 것에 그치지 않고, **성능 �
 
 <br>
 
-## **View System 기반 RichTextEditor 구현**
+### **3️⃣View System 기반 RichTextEditor 구현**
 
-### 요구사항
+**요구사항**
 
 - Bold, Italic, Font Size와 같은 Span Style과 문단(Paragraph) 스타일 변경이 가능하고 이미지 삽입이
 가능한 TextEditor
 - (1)텍스트 + (2)이미지 + (3)텍스트 구조에서  (1) ~ (3) 으로 서로의 경계를 넘어 드래그 선택이 가능하다.
 - 이미지는 글꼴 취급되어 백스페이스로 지울 수 있다.
 
-### 시도 및 문제
+**시도 및 문제**
 
 - Compose의 AnnotatedString을 사용한 에디터 구현
     - SpanStyle, Paragraph를 지원하지만 ImageSpan 같은 drawable 기반 Span이 없음
@@ -89,7 +89,7 @@ Andlife 팀은 단순히 기능을 만드는 것에 그치지 않고, **성능 �
 - TextField, BasicTextField에서 인라인 이미지 렌더링 기능 미지원
 - ImageSpan에 원본 크기 Bitmap 로드 시 메모리 사용량 증가
 
-### 해결방안
+**해결방안**
 
 - Compose 내에서 AndroidView를 활용하여 View System의 EditText + View Systme의 
 Spannable 조합 사용
