@@ -10,7 +10,7 @@ Andlife 팀은 단순히 기능을 만드는 것에 그치지 않고, **성능 �
 
 | 프로필 | 팀원 및 역할 | 핵심 역량 및 기술적 기여 (Impact) | 관련 기술 문서 |
 | :---: | :--- | :--- | :--- |
-| <img src="https://avatars.githubusercontent.com/u/92030316?v=4" width=100> | **김동경**<br>[@dongykung](https://github.com/dongykung) | • **커스텀 에디터:** 확장성 있는 Text Editor 직접 설계 및 구현<br>• **이미지 최적화:** Bitmap 로드 프로세스 개선 및 메모리 효율화<br>• **보안 인증:** 보안 및 로그인 구축 | [인코딩과 코덱]<br>[Bitmap 이미지 로드]<br>[TextEditor]<br>[Login] |
+| <img src="https://avatars.githubusercontent.com/u/92030316?v=4" width=100> | **김동경**<br>[@dongykung](https://github.com/dongykung) | • **커스텀 에디터:** ViewSystem 기반 Text Editor 설계 및 구현<br>• **Bitmap 다운샘플링:** Bitmap 다운샘플링 및 스케일링<br>• **인증, 인가:** API JWT Token 도입 | [인코딩과 코덱]<br>[Bitmap 이미지 로드]<br>[TextEditor]<br>[Login] |
 | <img src="https://avatars.githubusercontent.com/u/89926090?v=4" width=100> | **서정우**<br>[@seojw0124](https://github.com/seojw0124) | • **재생 최적화:** 비디오 자동 재생 성능 개선 및 대기 시간 단축<br>• **대용량 업로드:** Chunk 단위 미디어 업로드로 전송 안정성 확보<br>• **컴포넌트 설계:** 직관적인 시간 선택을 위한 커스텀 TimePicker 구현 | [미디어 업로드]<br>[TimePicker] |
 | <img src="https://avatars.githubusercontent.com/u/216482602?v=4" width=100> | **윤미오**<br>[@ant5555](https://github.com/ant5555) | • **사용자 유입:** 딥링크 시스템 구축을 통한 앱 전환율 최적화<br>• **데이터 영속성:** Room(로컬 DB)을 활용한 오프라인 데이터 처리<br>• **백그라운드:** 안정적인 미디어 다운로드 서비스 엔진 구축 | [딥링크]<br>[미디어 다운로드] |
 | <img src="https://avatars.githubusercontent.com/u/95002650?v=4" width=100> | **최동현**<br>[@CDHyun](https://github.com/CDHyun) | • **CI/CD:** CI/CD 파이프라인 자동화로 배포 사이클 단축<br>• **영상 재생 성능 개선:** 영상 재생 시 메모리 누수 분석 및 최적화<br>| [CI/CD]<br>[영상 재생 성능 개선] |
