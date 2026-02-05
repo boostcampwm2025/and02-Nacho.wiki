@@ -38,6 +38,8 @@ Andlife 팀은 단순히 기능을 만드는 것에 그치지 않고, **성능 �
 
 ### 2️⃣ 스크롤 시 영상 자동재생 성능 개선
 
+[상세 링크 - 영상 자동 재생](https://fabulous-gum-e0f.notion.site/2fa4cc359eb6806aab3ceb40567086c5?source=copy_link)
+
 **요구사항**
 
 - 스크롤 시 가장 중앙에 있는 아이템 자동 재생 (Instagram, Facebook 스타일)
