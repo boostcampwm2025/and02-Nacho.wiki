@@ -58,6 +58,7 @@ Andlife 팀은 단순히 기능을 만드는 것에 그치지 않고, **성능 �
 
 **해결**
 
+- [드로이드나이츠](https://www.youtube.com/watch?v=IKJ28ylReWE&t=473s) 영상을 참고하였습니다.
 - 오브젝트 풀 패턴으로 ExoPlayer 재사용 (RAM 기반 동적 풀 크기: 2~4개)
 - PlayerView도 ExoPlayer와 1:1 묶어 함께 풀링 → View Inflation 제거
 - 방명록 첫 페이지 영상 1MB 프리캐싱 도입
