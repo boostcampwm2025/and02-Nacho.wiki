@@ -3,6 +3,11 @@
 <br>
 <br>
 
+## System Architecture
+<img width="1080" height="400" alt="시스템아키텍처" src="https://github.com/user-attachments/assets/8299d2f1-1b0f-42c7-bca6-1781c2066a3b" />
+<br>
+<br>
+
 ## Core Contributors
 
 Andlife 팀은 단순히 기능을 만드는 것에 그치지 않고, **성능 최적화**와 **코드의 재사용성**, 그리고 **안정적인 배포 환경**을 구축하는 데 집중했습니다.    
