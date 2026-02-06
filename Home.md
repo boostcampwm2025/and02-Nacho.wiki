@@ -4,7 +4,9 @@
 <br>
 
 ## System Architecture
-<img width="1080" height="400" alt="시스템아키텍처" src="https://github.com/user-attachments/assets/8299d2f1-1b0f-42c7-bca6-1781c2066a3b" />
+
+<img width="100%" alt="Google Chrome 2026-02-06 01 41 02" src="https://github.com/user-attachments/assets/092ecb89-bc31-4ec2-a741-10a84ed41a41" />
+
 <br>
 <br>
 
