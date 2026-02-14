@@ -38,3 +38,6 @@
 
 ## 리팩토링
 - [Exo Player 객체 풀링 / 프리 캐싱](https://twisty-carbon-09a.notion.site/Exo-Player-Object-Pooling-2fde6806b6f480f3a799f490c6541593)
+
+## 기타
+- [유저 모집 및 광고 전략](https://shorthaired-mailman-881.notion.site/307c50288afe808b912afd88c9c20f5a?source=copy_link)
